@@ -1,0 +1,10 @@
+
+{
+  "name": "news-stitch-workspace",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd News-Stitch-Design && npm run dev",
+    "build": "cd News-Stitch-Design && npm run build",
+    "start": "cd News-Stitch-Design && npm start"
+  }
+}
